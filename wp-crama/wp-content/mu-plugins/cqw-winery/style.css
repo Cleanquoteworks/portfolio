@@ -1,0 +1,75 @@
+/* Fictional demo: Crama Dealul Mierlei. Palette and type follow the React design. */
+@font-face{font-family:'Bodoni Moda';src:url(fonts/bodoni.woff2) format('woff2');font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Bodoni Moda';src:url(fonts/bodoni-italic.woff2) format('woff2');font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:'Hanken Grotesk';src:url(fonts/hanken.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+/* Latin-extended (ă ș ț ...): declared after the base faces so these win for the extended range only */
+@font-face{font-family:'Bodoni Moda';src:url(fonts/bodoni-italic-latin-ext.woff2) format('woff2');font-weight:400 900;font-style:italic;font-display:swap;unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Bodoni Moda';src:url(fonts/bodoni-latin-ext.woff2) format('woff2');font-weight:400 900;font-style:normal;font-display:swap;unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Hanken Grotesk';src:url(fonts/hanken-latin-ext.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+:root{--rara:#3A0E20;--rara2:#561A33;--codru:#1C3328;--lime:#EEEDE7;--lime2:#E3E2DA;--bloom:#A99CB7;--oak:#C29458;--ink:#1B1A1C;--muted:#5b5a60}
+body{font-family:'Hanken Grotesk','Segoe UI',sans-serif;color:var(--ink);background:var(--lime);margin:0;overflow-x:hidden}
+/* Wrapped in body .elementor so these rules outrank Elementor's own kit styles. */
+body .elementor{
+.elementor-widget-text-editor,.elementor-widget-text-editor p,.elementor-widget-html,.elementor-widget-button .elementor-button,.elementor-widget-shortcode{font-family:'Hanken Grotesk','Segoe UI',sans-serif}
+.cqw-display,.cqw-display .elementor-heading-title{font-family:'Bodoni Moda',Didot,Georgia,serif;font-weight:400;letter-spacing:-.015em;line-height:1.02}
+.cqw-h2 .elementor-heading-title{font-family:'Bodoni Moda',Didot,Georgia,serif;font-weight:400;font-size:clamp(2.2rem,6vw,3.5rem);line-height:1;letter-spacing:-.015em;margin:0}
+.cqw-h1 .elementor-heading-title{font-family:'Bodoni Moda',Didot,Georgia,serif;font-weight:400;font-size:clamp(2.8rem,8vw,5.2rem);line-height:.98;letter-spacing:-.02em;color:var(--lime)}
+.cqw-h1 em{color:var(--oak);font-style:italic}
+.cqw-lead,.cqw-lead p{font-size:1.2rem;line-height:1.55;color:#e4d9de;max-width:44ch}
+.cqw-banner{background:var(--ink);color:#d9d6de;text-align:center;font-size:13px;padding:6px 16px}
+.cqw-banner,.cqw-banner .elementor-widget-text-editor,.cqw-banner p{color:#d9d6de;margin:0}
+.cqw-brand .elementor-heading-title{font-family:'Bodoni Moda',Didot,serif;font-weight:500;font-size:1.5rem;color:var(--lime)}
+.cqw-on-dark,.cqw-on-dark p{color:#d2c3cb}
+.cqw-sec-lead,.cqw-sec-lead p{font-size:1.1rem;line-height:1.6;max-width:52ch;color:var(--muted)}
+.cqw-codru .cqw-sec-lead,.cqw-codru .cqw-sec-lead p{color:#bfcbc2}
+.cqw-rara .cqw-sec-lead,.cqw-rara .cqw-sec-lead p{color:#d2c3cb}
+.cqw-stat{font-family:'Bodoni Moda',serif;font-size:2.4rem;color:var(--oak);line-height:1}
+.cqw-statlabel{font-size:.85rem;color:var(--bloom)}
+.cqw-photo img{width:100%;height:100%;min-height:18rem;object-fit:cover;border-radius:16px;display:block}
+/* buttons */
+.cqw-btn .elementor-button{font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:1rem;border-radius:999px;padding:14px 26px;background:var(--lime);color:var(--rara)}
+.cqw-btn .elementor-button:hover{background:#fff;color:var(--rara)}
+.cqw-btn-wa .elementor-button{background:#25D366;color:#0b2614}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--oak);outline-offset:3px}
+/* tasting table */
+.cqw-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:1.05rem}
+.cqw-table,.cqw-table th,.cqw-table td{padding:12px 4px;border:0;background:transparent}
+.cqw-table tbody tr:nth-child(odd) td,.cqw-table tbody tr:nth-child(odd) th,.cqw-table tbody tr:hover td,.cqw-table tbody tr:hover th{background:transparent}
+.cqw-table thead th{border-bottom:2px solid var(--codru)!important;vertical-align:bottom;text-align:center;font-weight:600}
+.cqw-table thead th:first-child{text-align:left;width:38%}
+.cqw-table tbody tr{border-bottom:1px solid var(--lime2)}
+.cqw-table tbody tr:last-child{border-bottom:0}
+.cqw-table tbody th{text-align:left;font-weight:500}
+.cqw-table td{text-align:center}
+.cqw-price{display:block;font-family:'Bodoni Moda',serif;font-size:2.4rem;line-height:.95;color:var(--rara);font-weight:400}
+.cqw-sub{display:block;font-size:.82rem;font-weight:400;color:var(--muted)}
+.cqw-coll{font-family:'Bodoni Moda',serif;font-style:italic;font-weight:400!important;color:var(--rara)}
+.cqw-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--rara)}
+.cqw-dash{display:inline-block;width:12px;height:1px;background:var(--muted);vertical-align:middle}
+.cqw-note{font-size:.95rem;color:var(--muted)}
+/* activities */
+.cqw-acts{list-style:none;margin:0;padding:0;display:grid;gap:20px}
+.cqw-acts li{padding-left:0}
+.cqw-acts strong{display:block;font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.4rem;color:var(--lime)}
+.cqw-acts span{color:#c7d2ca}
+/* contact list */
+.cqw-contact{list-style:none;margin:0;padding:0;display:grid;gap:16px;font-size:1.1rem;color:var(--lime)}
+.cqw-contact small{display:block;font-size:.82rem;color:var(--bloom)}
+/* footer */
+.cqw-footer,.cqw-footer .elementor-widget-text-editor,.cqw-footer p{color:#afacb4;font-size:.9rem;margin:0}
+/* Fluent form on the light card */
+.cqw-form-card{background:var(--lime);color:var(--ink);border-radius:16px;padding:24px;width:100%}
+.cqw-form-card .ff-el-input--label label{font-weight:600;color:var(--ink)}
+.cqw-form-card .ff-el-form-control{background:#fff;border:1px solid #8a8890;border-radius:8px;min-height:44px;color:var(--ink)}
+.cqw-form-card .ff-el-form-control:focus{border-color:var(--rara);box-shadow:0 0 0 3px var(--rara);outline:none}
+.cqw-form-card input:focus-visible,.cqw-form-card select:focus-visible,.cqw-form-card textarea:focus-visible,.cqw-form-card button:focus-visible{outline:3px solid var(--rara);outline-offset:3px}
+.cqw-cottages a:focus-visible{outline-color:var(--rara)}
+/* Focus ring: oak on the dark sections (6:1), wine on the light ones (oak is only 2.3:1 on lime). */
+.cqw-form-card .ff-btn-submit{background:var(--rara)!important;color:var(--lime)!important;border-radius:999px;font-weight:600;padding:14px 22px;width:100%;min-height:48px}
+.cqw-form-card .ff-btn-submit:focus-visible{outline:3px solid var(--rara);outline-offset:3px}
+.cqw-form-card .ff-message-success{border-left:4px solid var(--codru);background:#e6efe7;color:var(--ink);padding:10px 14px}
+.cqw-form-card .text-danger,.cqw-form-card .error{color:#a40e26}
+.cqw-privacy{font-size:.85rem;color:var(--muted)}
+@media (max-width:767px){.cqw-table{font-size:.95rem}.cqw-price{font-size:1.7rem}.cqw-form-card{padding:18px}}
+}
+.cqw-btn-dark .elementor-button{background:#3A0E20!important;color:#EEEDE7!important}
