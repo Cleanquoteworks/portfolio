@@ -12,6 +12,7 @@ Website design for cleaning companies, by CleanQuoteWorks.
 | `index.html`, `portfolio.css` | The portfolio page. |
 | `northline/` | **Northline (demo).** A concept site for a fictional cleaning company. It is not a real business and not paid client work. Its forms send nothing. |
 | `winery-demo/` | **Crama Dealul Mierlei (demo).** A concept site for a fictional Moldovan winery. The winery, prices and contact details are invented, and it is not paid client work. Photos are Unsplash examples. Built with React and Tailwind; this folder holds the built files only. |
+| `voltra/` | **Voltra (demo).** A concept site for a fictional home EV charger and solar installer, with a 4-step quote calculator in English and Romanian. It is not a real business and not paid client work. Prices are placeholders, photos are Unsplash examples and its forms send nothing. See `voltra/README.md`. |
 
 All files are plain HTML and CSS with relative links, so the site works at the domain root or in a subfolder.
 

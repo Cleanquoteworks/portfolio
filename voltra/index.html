@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="t.home">Voltra (concept): home EV chargers and solar, priced in a minute</title>
+<meta name="description" content="A concept site by CleanQuote Works for a fictional home EV charger and solar installer, with a 4-step quote calculator.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#EEE8DF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<a class="skip" href="#main" data-i18n="c.skip">Skip to content</a>
+<div class="concept" role="note">
+  <div class="wrap">
+    <span data-i18n="c.concept"><b>Concept site</b> · Voltra is a fictional company made by CleanQuote Works as a portfolio demo. Prices are placeholders and nothing you enter is sent.</span>
+    <a href="../" data-i18n="c.portfolio">See the CleanQuote Works portfolio ↗</a>
+  </div>
+</div>
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a class="logo" href="index.html" aria-label="Voltra, home">
+      <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M13.5 2 5 13.5h6L9.8 22 19 9.8h-6.2L13.5 2Z" fill="#fff"/></svg></span>
+      Voltra
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Main" data-i18n-attr="aria-label:c.navLabel">
+      <a href="how-it-works.html" data-page="how" data-i18n="c.nav.how">How it works</a>
+      <a href="projects.html" data-page="projects" data-i18n="c.nav.projects">Projects</a>
+      <a href="faq.html" data-page="faq" data-i18n="c.nav.faq">FAQ</a>
+      <a href="contact.html" data-page="contact" data-i18n="c.nav.contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:c.langLabel">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en"><span aria-hidden="true">EN</span><span class="visually-hidden">English, prices in pounds</span></button>
+        <button type="button" data-lang="ro" aria-pressed="false" lang="ro"><span aria-hidden="true">RO</span><span class="visually-hidden">Română, prețuri în lei</span></button>
+      </div>
+      <a class="btn btn-dark btn-sm btn-header" href="index.html#quote" data-quote-link data-i18n="c.getPrice">Get my price</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span class="visually-hidden" data-i18n="c.menu">Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="h.eyebrow">EV chargers &amp; rooftop solar</span></p>
+        <h1 class="display" id="hero-title"><span data-i18n="h.title1">Charge at home,</span><br><span class="swash serif"><span data-i18n="h.title2">run on sunshine.</span><svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14C60 5 130 3 190 7s80 6 106 2"/></svg></span></h1>
+        <p class="lede" data-i18n="h.lede">Voltra installs home EV chargers and solar panels. Answer three questions and see your price range, savings and install date in under a minute. <strong>A price, not a sales call.</strong></p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#quote" data-quote-link><span data-i18n="c.getPrice">Get my price</span> <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="play" href="how-it-works.html"><span class="play-circle" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor"/></svg></span><span data-i18n="h.how">See how it works</span></a>
+        </div>
+        <ol class="steps-mini">
+          <li><b aria-hidden="true">1</b><span data-i18n="h.s1">Price online</span></li>
+          <li><b aria-hidden="true">2</b><span data-i18n="h.s2">Free home survey</span></li>
+          <li><b aria-hidden="true">3</b><span data-i18n="h.s3">Install day</span></li>
+        </ol>
+      </div>
+
+      <div class="hero-visual">
+        <div class="photo-stack">
+          <div class="photo">
+            <img src="img/hero-house-dusk.webp" width="959" height="722" alt="" fetchpriority="high">
+            <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><span data-i18n="h.tag">Concept project</span></span>
+          </div>
+          <div class="float mini-savings" aria-live="polite">
+            <p class="mini-label" id="mini-label" data-i18n="h.miniLabel">Example: yearly savings</p>
+            <p class="mini-value" id="mini-value">–</p>
+            <div class="bars" aria-hidden="true"><i style="height:20%"></i><i style="height:36%"></i><i style="height:52%"></i><i style="height:68%"></i><i style="height:84%"></i><i style="height:100%"></i></div>
+            <p class="mini-foot" id="mini-foot" data-i18n="h.miniFoot">Running total, years 1–6</p>
+          </div>
+        </div>
+
+        <form class="float quote-card" id="quote" novalidate aria-labelledby="q-title">
+          <div class="quote-head">
+            <h2 class="quote-title" id="q-title" data-i18n="q.title">Your instant quote</h2>
+            <p class="quote-count" id="q-count" aria-live="polite">Step 1 of 4</p>
+          </div>
+          <div class="progress" aria-hidden="true"><span class="done"></span><span></span><span></span><span></span></div>
+
+          <div class="q-steps">
+            <!-- STEP 1: CHOOSE -->
+            <fieldset class="q-step" data-step="1">
+              <legend class="visually-hidden" data-i18n="q.s1.legend">Step 1: choose a product</legend>
+              <p class="q-legend" tabindex="-1" data-i18n="q.s1.title">What should we install?</p>
+              <p class="q-hint" data-i18n="q.s1.hint">Pick one. You can change it later.</p>
+              <div class="choice-list">
+                <label class="choice"><input type="radio" name="product" value="charger" required><span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="10" height="18" rx="2"/><path d="M14 8h2a2 2 0 0 1 2 2v5a2 2 0 0 0 4 0V8l-2-2M9.5 8 7.5 12h3L8.5 16"/></svg></span><span><span data-i18n="q.p.charger">EV charger</span><small data-i18n="q.p.chargerSub">7 kW smart wall charger</small></span></span></label>
+                <label class="choice"><input type="radio" name="product" value="solar"><span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20 6 9h12l3 11H3ZM4.5 14.5h15M10 9l-1 11M14 9l1 11M12 2v3M7 4l1 1.5M17 4l-1 1.5"/></svg></span><span><span data-i18n="q.p.solar">Solar panels</span><small data-i18n="q.p.solarSub">Rooftop system sized to your home</small></span></span></label>
+                <label class="choice"><input type="radio" name="product" value="both"><span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M5.6 5.6l2 2M3 12h3M18 12h3M16.4 7.6l2-2"/><circle cx="12" cy="13" r="4"/><path d="m12.8 11-1.6 2.2h1.6L11.2 15.5"/><path d="M4 21h16"/></svg></span><span><span data-i18n="q.p.both">Both together</span><small data-i18n="q.p.bothSub">One visit, and the car runs on your sun</small></span></span></label>
+              </div>
+              <p class="q-error" role="alert" data-error></p>
+              <div class="q-actions">
+                <button class="btn btn-dark" type="button" data-next><span data-i18n="q.next1">Next: your home</span> <span class="arrow" aria-hidden="true">→</span></button>
+              </div>
+            </fieldset>
+
+            <!-- STEP 2: HOME -->
+            <fieldset class="q-step" data-step="2" hidden>
+              <legend class="visually-hidden" data-i18n="q.s2.legend">Step 2: about your home</legend>
+              <p class="q-legend" tabindex="-1" data-i18n="q.s2.title">Tell us about your home</p>
+              <p class="q-hint" data-i18n="q.s2.hint">Best guesses are fine. The survey checks the details.</p>
+
+              <fieldset class="q-group">
+                <legend data-i18n="q.prop.legend">Property type</legend>
+                <div class="choice-list cols-3">
+                  <label class="choice compact"><input type="radio" name="property" value="detached" required><span data-i18n="q.prop.detached">Detached</span></label>
+                  <label class="choice compact"><input type="radio" name="property" value="semi"><span data-i18n="q.prop.semi">Semi-detached</span></label>
+                  <label class="choice compact"><input type="radio" name="property" value="terraced"><span data-i18n="q.prop.terraced">Terraced</span></label>
+                  <label class="choice compact"><input type="radio" name="property" value="bungalow"><span data-i18n="q.prop.bungalow">Bungalow</span></label>
+                  <label class="choice compact"><input type="radio" name="property" value="flat"><span data-i18n="q.prop.flat">Flat</span></label>
+                </div>
+              </fieldset>
+
+              <fieldset class="q-group" data-for="charger both">
+                <legend data-i18n="q.park.legend">Where do you park?</legend>
+                <div class="choice-list cols-3">
+                  <label class="choice compact"><input type="radio" name="parking" value="driveway"><span data-i18n="q.park.driveway">Driveway</span></label>
+                  <label class="choice compact"><input type="radio" name="parking" value="garage"><span data-i18n="q.park.garage">Garage</span></label>
+                  <label class="choice compact"><input type="radio" name="parking" value="street"><span data-i18n="q.park.street">On the street</span></label>
+                </div>
+              </fieldset>
+
+              <fieldset class="q-group" data-for="solar both">
+                <legend data-i18n="q.roof.legend">Which way does your roof face?</legend>
+                <div class="choice-list cols-2">
+                  <label class="choice compact"><input type="radio" name="roof" value="south"><span data-i18n="q.roof.south">South</span></label>
+                  <label class="choice compact"><input type="radio" name="roof" value="eastwest"><span data-i18n="q.roof.eastwest">East or west</span></label>
+                  <label class="choice compact"><input type="radio" name="roof" value="north"><span data-i18n="q.roof.north">North</span></label>
+                  <label class="choice compact"><input type="radio" name="roof" value="flat"><span data-i18n="q.roof.flat">Flat roof</span></label>
+                </div>
+              </fieldset>
+
+              <fieldset class="q-group">
+                <legend data-i18n="q.fuse.legend">Distance to your fuse box</legend>
+                <div class="choice-list cols-3">
+                  <label class="choice compact"><input type="radio" name="fuse" value="near" required><span data-i18n="q.fuse.near">Under 5 m</span></label>
+                  <label class="choice compact"><input type="radio" name="fuse" value="mid"><span data-i18n="q.fuse.mid">5–15 m</span></label>
+                  <label class="choice compact"><input type="radio" name="fuse" value="far"><span data-i18n="q.fuse.far">Over 15 m</span></label>
+                </div>
+              </fieldset>
+              <p class="q-error" role="alert" data-error></p>
+              <div class="q-actions">
+                <button class="q-back" type="button" data-back data-i18n="q.back">← Back</button>
+                <button class="btn btn-primary" type="button" data-next><span data-i18n="q.next2">See my price</span> <span class="arrow" aria-hidden="true">→</span></button>
+              </div>
+            </fieldset>
+
+            <!-- STEP 3: RESULT (filled in by js/quote.js) -->
+            <fieldset class="q-step" data-step="3" hidden>
+              <legend class="visually-hidden" data-i18n="q.s3.legend">Step 3: your price</legend>
+              <p class="q-legend" tabindex="-1" data-i18n="q.s3.title">Your price range</p>
+              <div id="q-result"></div>
+              <div class="q-actions">
+                <button class="q-back" type="button" data-back data-i18n="q.back">← Back</button>
+                <button class="btn btn-dark" type="button" data-next><span data-i18n="q.next3">Book a free survey</span> <span class="arrow" aria-hidden="true">→</span></button>
+              </div>
+            </fieldset>
+
+            <!-- STEP 4: BOOK -->
+            <fieldset class="q-step" data-step="4" hidden>
+              <legend class="visually-hidden" data-i18n="q.s4.legend">Step 4: book a survey</legend>
+              <p class="q-legend" tabindex="-1" data-i18n="q.s4.title">Pick a survey slot</p>
+              <p class="q-hint" data-i18n="q.s4.hint">A surveyor checks your home and confirms the price. It's free.</p>
+              <fieldset class="q-group">
+                <legend data-i18n="q.slot.legend">When suits you?</legend>
+                <div class="choice-list cols-3">
+                  <label class="choice compact"><input type="radio" name="slot" value="weekdayMorning" required><span><span><span data-i18n="q.slot.am">Weekday morning</span><small data-slot-hours="weekdayMorning"></small></span></span></label>
+                  <label class="choice compact"><input type="radio" name="slot" value="weekdayAfternoon"><span><span><span data-i18n="q.slot.pm">Weekday afternoon</span><small data-slot-hours="weekdayAfternoon"></small></span></span></label>
+                  <label class="choice compact"><input type="radio" name="slot" value="weekend"><span><span><span data-i18n="q.slot.we">Weekend</span><small data-slot-hours="weekend"></small></span></span></label>
+                </div>
+              </fieldset>
+              <p class="slot-date" id="slot-date" aria-live="polite"></p>
+              <div class="field">
+                <label for="q-name" data-i18n="q.name">Your name</label>
+                <input id="q-name" name="name" autocomplete="name" required>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="q-phone" data-i18n="q.phone">Phone</label>
+                  <input id="q-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="q-contact-help">
+                </div>
+                <div class="field">
+                  <label for="q-email" data-i18n="q.email">Email</label>
+                  <input id="q-email" name="email" type="email" autocomplete="email" aria-describedby="q-contact-help">
+                </div>
+              </div>
+              <p class="help muted" id="q-contact-help" style="font-size:12.5px;margin-top:-4px" data-i18n="q.contactHelp">Phone or email, one is enough. Your price is attached to the request.</p>
+              <p class="q-error" role="alert" data-error></p>
+              <div class="q-actions">
+                <button class="q-back" type="button" data-back data-i18n="q.back">← Back</button>
+                <button class="btn btn-primary" type="submit"><span data-i18n="q.submit">Request my survey</span> <span class="arrow" aria-hidden="true">→</span></button>
+              </div>
+            </fieldset>
+
+            <!-- DONE (filled in by js/quote.js) -->
+            <div class="q-step" data-step="5" hidden>
+              <div id="q-done"></div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="what-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2" id="what-title"><span data-i18n="w.title1">Three ways to cut</span> <span class="serif" data-i18n="w.title2">your energy bill.</span></h2>
+        <p class="lede" data-i18n="w.lede">Every price below starts from the same calculator as the quote above, so the number you see is the number we work from.</p>
+      </div>
+      <div class="cards-3">
+        <article class="card reveal">
+          <span class="ico-lg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="10" height="18" rx="2"/><path d="M14 8h2a2 2 0 0 1 2 2v5a2 2 0 0 0 4 0V8l-2-2M9.5 8 7.5 12h3L8.5 16"/></svg></span>
+          <h3 class="h3" data-i18n="w.c1.t">Home EV charger</h3>
+          <p data-i18n="w.c1.p">A 7 kW smart charger on your wall. Charge overnight on a cheap rate and wake up to a full battery.</p>
+          <p class="from"><span data-i18n="w.from">From</span> <strong data-from="charger">–</strong></p>
+        </article>
+        <article class="card reveal">
+          <span class="ico-lg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20 6 9h12l3 11H3ZM4.5 14.5h15M10 9l-1 11M14 9l1 11M12 2v3M7 4l1 1.5M17 4l-1 1.5"/></svg></span>
+          <h3 class="h3" data-i18n="w.c2.t">Rooftop solar</h3>
+          <p data-i18n="w.c2.p">Panels sized to your roof and your usage, with paperwork for the grid done for you.</p>
+          <p class="from"><span data-i18n="w.from">From</span> <strong data-from="solar">–</strong></p>
+        </article>
+        <article class="card dark reveal">
+          <span class="badge" data-i18n="w.c3.badge">Saves on one visit</span>
+          <h3 class="h3" data-i18n="w.c3.t">Solar + charger</h3>
+          <p data-i18n="w.c3.p">One survey, one electrician, one install. The charger can top up your car from spare solar power.</p>
+          <p class="from"><span data-i18n="w.from">From</span> <strong data-from="both">–</strong></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="price-title">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="p.eyebrow">What's in the price</span></p>
+        <h2 class="h2" id="price-title" style="margin-top:14px"><span data-i18n="p.title1">No surprises</span> <span class="serif" data-i18n="p.title2">on install day.</span></h2>
+        <p class="lede" style="margin-top:18px" data-i18n="p.lede">The online range covers a standard install. If the survey finds something extra, you see it in writing before you agree to anything.</p>
+      </div>
+      <div class="panel reveal">
+        <h3 class="h3" data-i18n="p.in">Included</h3>
+        <ul class="checks">
+          <li data-i18n="p.i1">Home survey and a fixed written quote</li>
+          <li data-i18n="p.i2">Equipment, cabling and the install itself</li>
+          <li data-i18n="p.i3">Safety testing and the certificates you need</li>
+          <li data-i18n="p.i4">App set-up and a walk-through before we leave</li>
+        </ul>
+        <h3 class="h3" style="margin-top:26px" data-i18n="p.out">Quoted separately</h3>
+        <ul class="checks no">
+          <li data-i18n="p.o1">Digging under paths or driveways</li>
+          <li data-i18n="p.o2">Upgrading an old fuse box</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="proj-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2" id="proj-title"><span data-i18n="pr.title1">Three homes,</span> <span class="serif" data-i18n="pr.title2">before and after.</span></h2>
+        <p class="lede" data-i18n="pr.lede">Concept projects that show how the numbers change once the install is done.</p>
+      </div>
+      <div class="cards-3">
+        <a class="card reveal" href="projects.html#case-1" style="text-decoration:none">
+          <span class="badge" data-i18n="c.conceptProject">Concept project</span>
+          <h3 class="h3" data-i18n="pr.c1">A charger at the end of a long driveway</h3>
+          <p data-i18n="pr.c1p">Public charging cost cut by about four fifths.</p>
+        </a>
+        <a class="card reveal" href="projects.html#case-2" style="text-decoration:none">
+          <span class="badge" data-i18n="c.conceptProject">Concept project</span>
+          <h3 class="h3" data-i18n="pr.c2">Solar on an east–west roof</h3>
+          <p data-i18n="pr.c2p">The monthly bill roughly halved.</p>
+        </a>
+        <a class="card reveal" href="projects.html#case-3" style="text-decoration:none">
+          <span class="badge" data-i18n="c.conceptProject">Concept project</span>
+          <h3 class="h3" data-i18n="pr.c3">Solar and a charger in one visit</h3>
+          <p data-i18n="pr.c3p">The car charges from the roof on sunny days.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 class="h2"><span data-i18n="cta.t1">Your price is</span> <span class="serif" data-i18n="cta.t2">one minute away.</span></h2>
+          <p data-i18n="cta.p">No email needed to see it. Book a survey only if the numbers work for you.</p>
+        </div>
+        <a class="btn btn-primary" href="#quote" data-quote-link><span data-i18n="c.getPrice">Get my price</span> <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html" aria-label="Voltra, home"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M13.5 2 5 13.5h6L9.8 22 19 9.8h-6.2L13.5 2Z" fill="#fff"/></svg></span>Voltra</a>
+        <p style="margin-top:12px;max-width:40ch" data-i18n="c.footer.about">Home EV chargers and rooftop solar, priced online before anyone visits. A concept by CleanQuote Works.</p>
+      </div>
+      <div>
+        <h2 data-i18n="c.footer.site">Site</h2>
+        <ul>
+          <li><a href="index.html#quote" data-quote-link data-i18n="c.getPrice">Get my price</a></li>
+          <li><a href="how-it-works.html" data-i18n="c.nav.how">How it works</a></li>
+          <li><a href="projects.html" data-i18n="c.nav.projects">Projects</a></li>
+          <li><a href="faq.html" data-i18n="c.nav.faq">FAQ</a></li>
+          <li><a href="contact.html" data-i18n="c.nav.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="c.footer.about2">About this demo</h2>
+        <ul>
+          <li data-i18n="c.footer.d1">Fictional company, invented prices</li>
+          <li data-i18n="c.footer.d2">Forms are demo-only and send nothing</li>
+          <li data-i18n="c.footer.d3">Photos: Unsplash (credits in the README)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span data-i18n="c.footer.built">Design and build: CleanQuote Works · Concept project, not client work</span>
+      <a href="#top" data-i18n="c.footer.top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+<div class="sticky-cta" id="sticky-cta">
+  <a class="btn btn-primary" href="index.html#quote" data-quote-link><span data-i18n="c.getPrice">Get my price</span> <span class="arrow" aria-hidden="true">→</span></a>
+</div>
+<script src="js/config.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/quote.js" defer></script>
+<script src="js/site.js" defer></script>
+</body>
+</html>
