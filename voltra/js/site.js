@@ -57,10 +57,10 @@
   });
   if (quote && location.hash === "#quote") setTimeout(focusQuote, 100);
 
-  /* Sticky mobile button: hidden while the quote card is on screen */
+  /* Sticky mobile button: hidden while another "Get my price" button or the quote card is on screen */
   var sticky = document.getElementById("sticky-cta");
   if (sticky && "IntersectionObserver" in window) {
-    var targets = [quote, document.querySelector(".site-footer")].filter(Boolean);
+    var targets = [quote, document.querySelector(".hero-ctas"), document.querySelector(".cta-band"), document.querySelector(".site-footer")].filter(Boolean);
     var visible = new Set();
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) { en.isIntersecting ? visible.add(en.target) : visible.delete(en.target); });
